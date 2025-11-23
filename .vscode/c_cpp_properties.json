@@ -1,0 +1,41 @@
+{
+    "configurations": [
+        {
+            "name": "Linux",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "${workspaceFolder}/external/json/include",
+                "${workspaceFolder}/external/asio/asio/include",
+                "${workspaceFolder}/external/crow/include"
+            ],
+            "defines": [
+                "LINUX_BUILD",
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "cStandard": "c23",
+            "cppStandard": "gnu++23",
+            "intelliSenseMode": "linux-gcc-x64"
+        },
+        {
+            "name": "Windows",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "${workspaceFolder}/external/json/include",
+                "${workspaceFolder}/external/asio/asio/include",
+                "${workspaceFolder}/external/crow/include"
+            ],
+            "defines": [
+                "WINDOWS_BUILD",
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ],
+            "cStandard": "c23",
+            "cppStandard": "gnu++23",
+            "intelliSenseMode": "windows-gcc-x64"
+        }
+    ],
+    "version": 4
+}

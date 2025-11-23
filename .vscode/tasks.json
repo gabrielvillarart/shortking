@@ -1,0 +1,39 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Generate Project(Debug)",
+            "type": "shell",
+            "command": "cmake -B build -DCMAKE_BUILD_TYPE=Debug",
+            "group": "build",
+            "problemMatcher": [],
+            "detail": "Generates makefiles using cmake."
+        },
+        {
+            "label": "Build Project(Debug)",
+            "type": "shell",
+            "command": "cmake --build build --config Debug",
+            "group": "build",
+            "dependsOn": "Generate Project(Debug)",
+            "problemMatcher": [],
+            "detail": "Builds the project using the generated makefiles with debug configuration."
+        },
+        {
+            "label": "Generate Project(Release)",
+            "type": "shell",
+            "command": "cmake -B build -DCMAKE_BUILD_TYPE=Release",
+            "group": "build",
+            "problemMatcher": [],
+            "detail": "Generates makefiles using cmake."
+        },
+        {
+            "label": "Build Project(Release)",
+            "type": "shell",
+            "command": "cmake --build build --config Release",
+            "group": "build",
+            "dependsOn": "Generate Project(Release)",
+            "problemMatcher": [],
+            "detail": "Builds the project using the generated makefiles with release configuration."
+        }
+    ]
+}
